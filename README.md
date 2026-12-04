@@ -150,16 +150,6 @@ Earlier web development work showcasing my software engineering and frontend dev
 - Reliable model evaluation and reproducible experiments
 - Scalable data processing and end-to-end analytical applications
 
-## GitHub activity
-
-<div align="center">
-
-[![GitHub activity](https://github-readme-stats.vercel.app/api?username=PranayRoberts&show_icons=true&hide_border=true&theme=transparent&hide_rank=true)](https://github.com/PranayRoberts)
-
-</div>
-
-<!-- The statistics image uses a third-party service and can occasionally be unavailable. Remove this section if it is unreliable. -->
-
 ---
 
 <div align="center">
