@@ -1,161 +1,119 @@
-<div align="center">
+<!-- Profile README for github.com/PranayRoberts -->
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B26,50:283B70,100:7E57C2&height=220&section=header&text=Pranay%20Roberts&fontSize=52&fontColor=F0F3FF&fontAlignY=37&desc=DATA%20SCIENCE%20%7C%20ENGINEERING%20%7C%20APPLIED%20AI&descSize=15&descAlignY=59&animation=fadeIn" alt="Pranay Roberts | Data science, engineering and applied AI" />
+</p>
 
-# Hi, I'm Pranay Roberts!
+<p align="center">
+  <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=7AA2F7&center=true&vCenter=true&width=680&height=55&lines=Master+of+Data+Science+%40+Monash;Former+Software+Engineer+%40+Capgemini;Machine+Learning+%26+Statistical+Modelling;Exploring+Applied+AI+%26+LLMs;From+raw+data+to+useful+applications" alt="Master of Data Science at Monash | Former Software Engineer at Capgemini" /></a>
+</p>
 
-**Data Science · Machine Learning · Software Engineering · Applied AI**
-
-Master of Data Science @ Monash University | Former Software Engineer @ Capgemini
-
-Melbourne, Australia
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pranay-roberts/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white)](https://www.kaggle.com/pranayroberts)
-[![GitHub](https://img.shields.io/badge/GitHub-Repositories-24292F?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PranayRoberts?tab=repositories)
-
-</div>
+<p align="center">
+  <a href="https://www.linkedin.com/in/pranay-roberts/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.kaggle.com/pranayroberts"><img src="https://img.shields.io/badge/Kaggle-Profile-167DA5?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" /></a>
+  <a href="https://github.com/PranayRoberts?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Repositories-24283B?style=for-the-badge&logo=github&logoColor=white" alt="GitHub repositories" /></a>
+</p>
+<p align="center"><b>Melbourne, Australia</b> · Open to internships, graduate roles and research opportunities</p>
 
 ---
 
 ## About me
 
-I'm a Master of Data Science student at Monash University with approximately three years of professional software engineering experience at Capgemini. My background in backend development, debugging and API development complements my postgraduate work in statistical modelling, machine learning and data analytics.
+I'm a Master of Data Science student at Monash University with approximately three years of professional software engineering experience at Capgemini. I bring an engineering perspective to data science, combining statistical reasoning, reproducible analysis and practical application development.
 
-I enjoy solving problems across the full data science workflow: preparing data, exploring patterns, building and evaluating models, and communicating results through visualisations and usable applications.
-
-- **Data science:** statistical modelling, exploratory data analysis, regression, classification and model evaluation.
-- **Data products:** data processing pipelines, interactive dashboards and analytical applications.
-- **Software engineering:** Java, Spring Boot, REST APIs, React, debugging and defect resolution.
-- **Research interests:** large language models (LLMs), AI-assisted software testing and debugging, and reliable machine learning systems.
-
-**Open to:** Data Science · Data Analytics · Machine Learning internships and graduate opportunities · Research collaborations
+- Studying statistical modelling, machine learning, databases and research methods.
+- Experienced in Java, Spring Boot, REST APIs, React and debugging enterprise applications.
+- Interested in turning complex datasets into useful models, visualisations and data products.
+- Exploring LLM-assisted software testing, debugging and reliable AI systems.
+- Programming Bootcamp Tutor at Monash in 2026; selected as an IT Postgraduate Peer Mentor for 2027.
 
 ## Technical stack
 
-**Languages**
+### Data science & statistical computing
+<p>
+  <img src="https://skillicons.dev/icons?i=py,r&theme=dark" alt="Python and R" />
+  <br/>
+  <img src="https://img.shields.io/badge/SQL-283B70?style=for-the-badge&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas" />
+  <img src="https://img.shields.io/badge/NumPy-355C8C?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/XGBoost-B85A00?style=for-the-badge" alt="XGBoost" />
+  <img src="https://img.shields.io/badge/Jupyter-B85A00?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter" />
+  <img src="https://img.shields.io/badge/RStudio-477EAA?style=for-the-badge&logo=rstudioide&logoColor=white" alt="RStudio" />
+</p>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
+### Visualisation & data applications
+<p>
+  <img src="https://skillicons.dev/icons?i=react,ts,js,tailwind,vite&theme=dark" alt="React, TypeScript, JavaScript, Tailwind CSS and Vite" />
+  <br/>
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white" alt="Plotly" />
+  <img src="https://img.shields.io/badge/Recharts-197E88?style=for-the-badge" alt="Recharts" />
+</p>
 
-**Data science & statistical learning**
+### Software engineering & developer tools
+<p>
+  <img src="https://skillicons.dev/icons?i=java,spring,bash,linux,git,github,vercel&theme=dark" alt="Java, Spring, Bash, Linux, Git, GitHub and Vercel" />
+  <br/>
+  <img src="https://img.shields.io/badge/REST_APIs-414868?style=for-the-badge" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Relational_Databases-283B70?style=for-the-badge" alt="Relational databases" />
+</p>
 
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![XGBoost](https://img.shields.io/badge/XGBoost-FF6600?style=flat-square)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![RStudio](https://img.shields.io/badge/RStudio-75AADB?style=flat-square&logo=rstudioide&logoColor=white)
-![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?style=flat-square&logo=kaggle&logoColor=white)
-
-**Data visualisation & applications**
-
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=flat-square)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white)
-
-**Backend, databases & developer tools**
-
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
-![REST APIs](https://img.shields.io/badge/REST_APIs-475569?style=flat-square)
-![Relational Databases](https://img.shields.io/badge/Relational_Databases-336791?style=flat-square)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-24292F?style=flat-square&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-## Data science & machine learning focus
-
-| Area | Methods and experience |
+| Data science focus | Methods |
 | :--- | :--- |
-| Data preparation | Cleaning, validation, transformation, exploratory analysis and feature preparation |
-| Statistical modelling | Regression, classification, model interpretation and performance analysis |
-| Machine learning | Tree-based models, random forests, support vector machines, gradient boosting and neural network fundamentals |
-| Model evaluation | Cross-validation, hyperparameter exploration, overfitting analysis and data leakage prevention |
-| Visual analytics | Interactive charts, geographic visualisation, dashboards and KPI reporting |
-| Data management | SQL, relational databases and reproducible processing workflows |
-| Research methods | Literature review, research ethics, survey and interview design |
+| Data preparation | Data cleaning, validation, EDA and feature preparation |
+| Statistical learning | Regression, classification, model interpretation |
+| Machine learning | Decision trees, random forests, SVM, boosting, neural network fundamentals |
+| Evaluation | Cross-validation, predictive metrics, overfitting and leakage prevention |
+| Visual analytics | Dashboards, geographic visualisation and reporting |
+| Research | Literature review, research ethics, survey and interview design |
 
 ## Selected projects & applied work
 
-### Child Welfare Analytics Dashboard — CRY
+| Project | Description | Stack |
+| :--- | :--- | :--- |
+| **Child Welfare Analytics — CRY** | Data processing and interactive analytics across education, welfare and program indicators. A privacy-safe public showcase is planned. | Python, pandas, NumPy, React, Plotly, TypeScript |
+| **Statistical Modelling & Predictive Analytics** | Monash coursework comparing regression and classification models, predictive performance and generalisation. | R, statistical learning, model evaluation |
+| **Data Exploration & Processing** | Monash coursework involving data validation, reproducible analysis and visualisation. | R, Bash, AWK |
+| **[Personal Portfolio](https://github.com/PranayRoberts/Portfolio)** | Earlier web development work demonstrating my frontend and software engineering background. | JavaScript, web development |
 
-An analytics application supporting exploration of education, welfare and program indicators across multiple datasets. My work combines Python-based processing with an interactive web dashboard.
+<!-- Add links to independent public-data projects as they are completed. -->
 
-| | |
-| :--- | :--- |
-| Stack | Python · pandas · NumPy · Plotly · React · TypeScript · Recharts |
-| Focus | Data preparation, visual analytics, geographic comparisons and reporting |
-| Scale | Project documentation describes over 1.4 million source records across program areas (not unique individuals) |
-| Public showcase | A privacy-safe demonstration is planned |
+## Experience
 
-<!-- Add a repository/demo link only after checking organisational permission and removing sensitive data from files, deployments and git history. -->
-
-### Statistical Modelling & Predictive Analytics — Monash coursework
-
-Applied statistical learning to regression and classification problems, comparing model performance and generalisation using reproducible experiments.
-
-**Focus:** R · model comparison · cross-validation · predictive performance · overfitting and leakage prevention
-
-### Data Exploration & Processing — Monash coursework
-
-Worked with structured datasets to validate records, identify patterns and communicate findings using reproducible scripts and visualisations.
-
-**Focus:** R · Bash · AWK · data validation · exploratory analysis · visualisation
-
-<!-- Coursework summaries only. Publish independent, original implementations using public data and link them here when ready. Do not upload restricted assignment materials. -->
-
-### Personal Portfolio
-
-Earlier web development work showcasing my software engineering and frontend development background.
-
-[View repository →](https://github.com/PranayRoberts/Portfolio)
-
-## Professional experience
-
-### Software Engineer — Capgemini
-*Bangalore, India · Approximately 3 years · Until December 2025*
+**Software Engineer · Capgemini**  
+Bangalore, India · Approximately 3 years · Until December 2025
 
 - Developed and maintained enterprise applications using Java, Spring Boot and REST APIs.
-- Worked across backend and frontend components, including React-based interfaces.
-- Investigated application issues, debugged defects and contributed to software maintenance.
+- Worked with backend and React-based frontend components; investigated defects and debugged application issues.
 - Gained exposure to AI-assisted development through an early GitHub Copilot pilot.
 
-### Programming Bootcamp Tutor — Monash University
-*Melbourne, Australia · 2026*
+**Programming Bootcamp Tutor · Monash University**  
+Melbourne, Australia · 2026
 
-- Supported students learning Python and foundational programming concepts.
-- Explained problem-solving approaches and helped students understand code and debugging.
-- Contributed to instructional resources, including solution walkthroughs.
+- Supported students learning Python, problem-solving and foundational programming concepts.
+- Contributed to instructional resources and solution walkthroughs.
 
 ## Education & recognition
 
-| Institution | Qualification | Details |
-| :--- | :--- | :--- |
-| Monash University | Master of Data Science | 2026 – Present |
-| Presidency University | B.Tech. in Computer Science and Engineering | CGPA: 8.9/10 |
+| Institution | Qualification |
+| :--- | :--- |
+| Monash University | Master of Data Science · 2026 – Present |
+| Presidency University | B.Tech. Computer Science and Engineering · CGPA 8.9/10 |
 
-- Received academic recognition from the Monash Faculty of IT for strong academic performance in 2026.
-- Selected as a Monash IT Postgraduate Peer Mentor for 2027.
+- Academic recognition from the Monash Faculty of IT for strong academic performance in 2026.
+- Selected as an IT Postgraduate Peer Mentor for 2027.
 
-## Research interests & current learning
+## Research & current learning
 
 - Applied machine learning and statistical data modelling
 - Deep learning and large language models
 - LLM-assisted software testing, debugging and program analysis
-- Reliable model evaluation and reproducible experiments
-- Scalable data processing and end-to-end analytical applications
+- Reliable model evaluation, reproducibility and scalable data processing
 
 ---
 
-<div align="center">
-
-**Let's connect and build something useful with data.**
-
-[LinkedIn](https://www.linkedin.com/in/pranay-roberts/) · [Kaggle](https://www.kaggle.com/pranayroberts) · [GitHub](https://github.com/PranayRoberts)
-
-</div>
+<p align="center"><b>Let's connect and build something useful with data.</b></p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/pranay-roberts/">LinkedIn</a> · <a href="https://www.kaggle.com/pranayroberts">Kaggle</a> · <a href="https://github.com/PranayRoberts">GitHub</a>
+</p>
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1B26,50:283B70,100:7E57C2&height=100&section=footer" alt="Blue and purple wave footer" />
+</p>
